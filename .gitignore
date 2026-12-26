@@ -1,0 +1,16 @@
+# Private or generated. Family pictures end up in the app assets, so they never go to git.
+app/src/main/assets/www/bg/
+app/src/main/assets/www/photo/
+app/src/main/assets/www/config.js
+app/src/main/res/drawable-nodpi/
+app/*.apk
+app/*.keystore
+app/*.idsig
+tv/links.txt
+tv/channels.txt
+tv/place.txt
+tv/result/
+tv/cleanyourtv/
+tools/.page.html
+__pycache__/
+.DS_Store

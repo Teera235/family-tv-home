@@ -1,0 +1,21 @@
+{
+  "name": "คุณตา",
+  "title": "ทีวีของครอบครัว",
+  "cheer": "เชียร์หงส์แดงด้วยกัน",
+  "photos": [
+    {"file": "01-garden.jpg", "caption": "ในสวน", "focus": "50% 60%"},
+    {"file": "02-sea.jpg", "caption": "ไปทะเล", "focus": "50% 60%"},
+    {"file": "03-mountain.jpg", "caption": "ขึ้นดอย", "focus": "50% 60%"},
+    {"file": "04-home.jpg", "caption": "หน้าบ้าน", "focus": "50% 60%"},
+    {"file": "05-market.jpg", "caption": "เดินตลาด", "focus": "50% 60%"},
+    {"file": "06-field.jpg", "caption": "กลางทุ่งนา", "focus": "50% 60%"},
+    {"file": "07-night.jpg", "caption": "งานวัด", "focus": "50% 60%"},
+    {"file": "08-dinner.jpg", "caption": "มื้อเย็น", "focus": "50% 60%"}
+  ],
+  "home": [
+    {"cutout": "cutout-grandpa.png", "left": 640, "top": 96, "width": 470},
+    {"photo": "01-garden.jpg"},
+    {"cutout": "cutout-family.png", "left": 560, "top": 110, "width": 660},
+    {"photo": "06-field.jpg"}
+  ]
+}
