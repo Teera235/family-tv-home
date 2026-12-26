@@ -80,7 +80,7 @@ at = lambda i: names[i % len(names)]
 pages = {
     "home": [hero(h) for h in cfg["home"]],
     "football": [side(at(1), True), side(at(4), True)],
-    "links": [side(at(7)), side(at(2))],
+    "links": [side(at(4)), side(at(2))],
     "apps": [side(at(3)), side(at(0))],
     "inputs": [side(at(5)), side(at(6))],
     "settings": [side(at(2)), side(at(3))],

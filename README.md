@@ -6,11 +6,11 @@ A home screen for an Android TV, made for my grandfather. It greets him by name,
 
 ![Android TV 12](https://img.shields.io/badge/Android_TV-12-222222?style=flat-square) ![Java](https://img.shields.io/badge/Java-no_app_libraries-222222?style=flat-square) ![License: MIT](https://img.shields.io/badge/license-MIT-222222?style=flat-square)
 
-<img src="docs/images/home.jpg" alt="Home screen in Thai: a greeting, a large clock, the weather, the next Liverpool match and five app buttons beside a cartoon grandfather in a red and white scarf" width="100%" />
+<img src="docs/images/home.jpg" alt="Home screen in Thai: a greeting, a large clock, the weather, the next Liverpool match and five app buttons beside my grandfather giving a thumbs up on his red scooter" width="100%" />
 
 </div>
 
-<sub>The family in these pictures is a cartoon. The real photos stay on the TV at home.</sub>
+<sub>The man on the red scooter is my grandfather. The sample family in <code>photos/</code> is a cartoon, so you can build and try the app without your own pictures.</sub>
 
 ## The project
 
@@ -38,7 +38,7 @@ Photos fill the album, the backgrounds and the screensaver.
 
 | Album | Links |
 | :---: | :---: |
-| <img src="docs/images/album.jpg" alt="Family album with eight captioned pictures" /> | <img src="docs/images/links.jpg" alt="Links page with large rows" /> |
+| <img src="docs/images/album.jpg" alt="Family album with captioned pictures" /> | <img src="docs/images/links.jpg" alt="Links page with large rows" /> |
 | **New clips from chosen YouTube channels** | **Settings in six rows** |
 | <img src="docs/images/clips.jpg" alt="Six recent clips" /> | <img src="docs/images/settings.jpg" alt="Settings page" /> |
 
